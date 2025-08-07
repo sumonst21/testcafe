@@ -99,7 +99,7 @@
     "moment": "^2.10.3",
     "moment-duration-format-commonjs": "^1.0.0",
     "mustache": "^2.1.2",
-    "nanoid": "^1.0.1",
+    "nanoid": "^5.1.5",
     "node-version": "^1.0.0",
     "os-family": "^1.0.0",
     "parse5": "^1.5.0",
@@ -124,7 +124,7 @@
     "testcafe-reporter-spec": "^2.1.1",
     "testcafe-reporter-xunit": "^2.1.0",
     "time-limit-promise": "^1.0.2",
-    "tmp": "0.0.28",
+    "tmp": "0.2.4",
     "tree-kill": "^1.1.0",
     "typescript": "^3.3.3"
   },
